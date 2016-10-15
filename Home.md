@@ -1,0 +1,3 @@
+Welcome to the uniquedatasolve wiki!
+
+Data integration usually helps us with collection of data combining from different sources and  presents a view of unification of data. This process becomes useful in a variety of commercial ventures. It includes both commercial and scientific databases that helps to solve a good many problems.Data integration may be a useful tool for exploring data in internet marketing ventures also. The people can solve their financial crisis using unified  data from various marketing sources with exploring various meaningful and valuable information. Data integration might be a good solution finder which delivers trusted data from a variety of e-commerce resources.
